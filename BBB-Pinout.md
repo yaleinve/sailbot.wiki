@@ -1,5 +1,5 @@
 servo1:
-  1. data pin appears to be P8_07, but getting an error with this pin.
+  1. data pin appears to be P8_07, but getting an error with this pin. (whoops it is actually P8_19
 
 servo 2: 
   1. data pin is P8_13
