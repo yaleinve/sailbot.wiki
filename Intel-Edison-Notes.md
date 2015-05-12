@@ -29,7 +29,8 @@ We are using the Edison Arduino Breakout Kit for starters: https://www.sparkfun.
   * Especially important is the RAM boost, since ROS is a memory hog
 
 ### CONS
-* Terrible community support
+* Terrible community support -- at the mercy of bad / occasionally sparse documentation
+  * We're pioneers!
 
 # Installation Guide
 1. Install Debian Ubilinux: https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison
