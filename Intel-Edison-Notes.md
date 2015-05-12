@@ -2,6 +2,7 @@
 
 # Overview
 **Intel Edison Specs**: http://download.intel.com/support/edison/sb/edison_pb_331179001.pdf
+
 **Benchmarking against BBB**: http://www.davidhunt.ie/raspberry-pi-beaglebone-black-intel-edison-benchmarked/
 
 ## Important details
