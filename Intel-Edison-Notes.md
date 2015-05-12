@@ -26,7 +26,7 @@ We are using the Edison Arduino Breakout Kit for starters: https://www.sparkfun.
 
 ### PROS
 * Excellent form factor
-* Better computing specsthan BBB -- see benchmarking [here](http://www.davidhunt.ie/raspberry-pi-beaglebone-black-intel-edison-benchmarked/)
+* Better computing specs than BBB -- see benchmarking [here](http://www.davidhunt.ie/raspberry-pi-beaglebone-black-intel-edison-benchmarked/)
   * Especially important is the RAM boost, since ROS is a memory hog
 
 ### CONS
